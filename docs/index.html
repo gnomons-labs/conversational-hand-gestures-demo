@@ -225,6 +225,25 @@ code{ font-family:'JetBrains Mono', monospace; font-size:0.92em; background:var(
 }
 .stat-label{ font-size:12.5px; color:var(--ink-soft); line-height:1.4; }
 
+/* Award */
+.award-pill{
+  display:inline-flex; align-items:center; gap:8px; margin-top:22px;
+  font-size:13.5px; font-weight:600; color:#92400e; text-decoration:none;
+  background:#fffbeb; border:1px solid #fde68a; border-radius:99px;
+  padding:7px 14px 7px 11px; transition:border-color .15s ease;
+}
+.award-pill:hover{ border-color:#f59e0b; }
+.award-photo{
+  margin:22px 0 0; border:1px solid var(--line); border-radius:10px;
+  overflow:hidden; box-shadow:var(--shadow);
+}
+.award-photo img{ width:100%; height:auto; display:block; }
+.award-photo figcaption{ font-size:12.5px; color:var(--ink-mute); padding:10px 14px; }
+.materials{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:22px; }
+@media (max-width:680px){ .materials{ grid-template-columns:1fr; } }
+.materials .card a{ color:var(--brand-dark); font-weight:600; font-size:14px; }
+.materials .links{ display:flex; gap:14px; }
+
 </style>
 
 <div class="wrap">
@@ -245,6 +264,7 @@ code{ font-family:'JetBrains Mono', monospace; font-size:0.92em; background:var(
         leaves the device, so the conversation stays private to the
         child using it.
       </p>
+      <a class="award-pill" href="#award"><span aria-hidden="true">&#x1F3C6;</span>Encouragement Award &middot; TRON Programming Contest 2026</a>
     </div>
     <div class="diagram-box">
       <svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An open hand gesture on the left leads to a responding face on the right.">
@@ -266,6 +286,41 @@ code{ font-family:'JetBrains Mono', monospace; font-size:0.92em; background:var(
       <div class="diagram-cap">a gesture in &middot; a reaction back &middot; on screen, right away</div>
     </div>
   </div>
+
+  <section id="award">
+    <div class="section-label">Award</div>
+    <h2>Encouragement Award, TRON Programming Contest 2026</h2>
+    <p class="lede">
+      Conversational Hand Gestures received the Encouragement Award
+      (&#x6FC0;&#x52B1;&#x8CDE;) in the RTOS Application General
+      Division of the
+      <a href="https://www.tron.org/programming_contest-2026/programming_contest_2026_awards/">TRON Programming Contest 2026</a>.
+      Results were announced at the award ceremony on December 10,
+      2026, held at the 2026 TRON Symposium (TRONSHOW) in Tokyo, where
+      the materials below were presented.
+    </p>
+    <figure class="award-photo">
+      <img src="img/figure1-demo-on-board.jpg"
+           alt="The demo running on the EK-RA8P1 board: a hand shows an open palm and the face on screen greets it with HI." loading="lazy">
+      <figcaption>A child shows an open palm, and the face on the screen greets them with &ldquo;HI.&rdquo;</figcaption>
+    </figure>
+    <div class="materials">
+      <div class="card">
+        <h3>Presentation</h3>
+        <div class="links">
+          <a href="https://github.com/gnomons-labs/conversational-hand-gestures-demo/blob/main/award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-EN.pptx">English (PPTX)</a>
+          <a href="https://github.com/gnomons-labs/conversational-hand-gestures-demo/blob/main/award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-JA.pptx">&#x65E5;&#x672C;&#x8A9E; (PPTX)</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Write-up</h3>
+        <div class="links">
+          <a href="https://github.com/gnomons-labs/conversational-hand-gestures-demo/blob/main/award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-EN.docx">English (DOCX)</a>
+          <a href="https://github.com/gnomons-labs/conversational-hand-gestures-demo/blob/main/award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-JA.docx">&#x65E5;&#x672C;&#x8A9E; (DOCX)</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section>
     <div class="section-label">Demo</div>
