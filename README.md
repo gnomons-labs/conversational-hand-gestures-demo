@@ -15,6 +15,7 @@ The materials presented at the ceremony are in [award-ceremony-materials/](award
 |---|---|---|
 | Presentation | [PPTX](award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-EN.pptx) | [PPTX](award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-JA.pptx) |
 | Write-up | [DOCX](award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-EN.docx) | [DOCX](award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-JA.docx) |
+
 ![The demo running on the EK-RA8P1 board](award-ceremony-materials/figure1-demo-on-board.jpg)
 
 ## Overview
