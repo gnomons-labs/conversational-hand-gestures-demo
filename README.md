@@ -4,6 +4,19 @@
 
 🔗 [Introduction page](https://www.gnomons.com/conversational-hand-gestures-demo/)
 
+🏆 **Encouragement Award (激励賞), RTOS Application General Division — [TRON Programming Contest 2026](https://www.tron.org/programming_contest-2026/programming_contest_2026_awards/)**
+
+## Award
+Conversational Hand Gestures Demo received the **Encouragement Award** in the RTOS Application General Division of the [TRON Programming Contest 2026](https://www.tron.org/programming_contest-2026/programming_contest_2026_awards/). Results were announced at the award ceremony on December 10, 2026, held at the 2026 TRON Symposium (TRONSHOW) in Tokyo.
+
+The materials presented at the ceremony are in [award-ceremony-materials/](award-ceremony-materials/), in English and Japanese:
+
+| | English | Japanese |
+|---|---|---|
+| Presentation | [PPTX](award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-EN.pptx) | [PPTX](award-ceremony-materials/conversational-hand-gestures-demo-award-presentation-JA.pptx) |
+| Write-up | [DOCX](award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-EN.docx) | [DOCX](award-ceremony-materials/conversational-hand-gestures-demo-award-writeup-JA.docx) |
+![The demo running on the EK-RA8P1 board](award-ceremony-materials/figure1-demo-on-board.jpg)
+
 ## Overview
 - Conversational Hand Gestures is an interactive demo built for children and anyone who communicates better without voice or touch: a child raises an open palm, a cartoon face on screen greets them, and the two hold a short conversation, a game, a story, and a goodbye — all through five hand shapes.
 - The TRON × AI theme here is combining an RTOS and AI rather than running one alongside the other. On µT-Kernel 3.0, two independent AI workloads — computer vision and language generation — share a single Renesas RA8P1 chip through the kernel's own scheduling and memory primitives, so a slow language model can never stall a live camera pipeline.
